@@ -14,7 +14,7 @@ markdown
 -   **3**: 手动分割
 -   **4**: 为了众包标注的需要，标注者可以提供每个标注的信心指数，供领域内专家参考
 
-![Fig. 1](figs/fig1.png)
+![Fig. 1](figs/Fig1.png)
 
 ## 🚀 快速开始
 codes文件夹提供了分割工具的代码;
@@ -29,3 +29,4 @@ annotation-tool文件夹是打包后的可执行文件.
 ![分割方法选择](figs/menu.png)
 ![UI主界面](figs/ui-sam.png)
 SAM/检查/手动分割的结果分别被储存到 与.exe文件同级的sam_segmentation, refine_segmentation, manual_segmentation文件夹下。其中SAM的分割结果中的prompt.txt还记录了每次提示的提示点坐标和标签。
+
